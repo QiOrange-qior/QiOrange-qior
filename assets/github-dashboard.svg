@@ -1,10 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="960" height="340" viewBox="0 0 960 340" role="img" aria-labelledby="title desc">
 <title id="title">Dylan — GitHub contribution timeline</title>
-<desc id="desc">2025-11-30 to 2026-11-30: 130 contributions on 79 active days. Monthly totals; partial first and last months. Counts reflect GitHub API visibility.</desc>
+<desc id="desc">2025-11-30 to 2026-12-01: 130 contributions on 79 active days. Monthly totals; partial first and last months. Counts reflect GitHub API visibility.</desc>
 <style>text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;fill:#263e3b}.muted{fill:#697a75}.small{font-size:14px}.label{font-size:16px}.mono{font-family:ui-monospace,monospace;letter-spacing:1px}</style>
 <rect x="1" y="1" width="958" height="338" rx="20" fill="#f7faf8" stroke="#dce6df"/>
 <text x="28" y="38" class="label mono">THE MAKING LOG</text>
-<text x="932" y="38" text-anchor="end" class="small muted">Updated 2026-11-30 11:55 UTC</text>
+<text x="932" y="38" text-anchor="end" class="small muted">Updated 2026-12-01 19:36 UTC</text>
 <text x="28" y="125" font-size="64" font-weight="650">130</text>
 <text x="30" y="155" class="label">过去一年 · GitHub 贡献</text>
 <text x="30" y="200" font-size="26" font-weight="600">79</text>
@@ -14,45 +14,48 @@
 <path d="M306 252H930" stroke="#dce6df" stroke-dasharray="3 5"/>
 <path d="M306 182.0H930" stroke="#dce6df" stroke-dasharray="3 5"/>
 <path d="M306 112H930" stroke="#dce6df" stroke-dasharray="3 5"/>
-<rect x="312.00" y="252.00" width="36.00" height="0.00" rx="4" fill="#4f877c"><title>2025-11: 0 contributions</title></rect>
-<text x="330.00" y="243.00" text-anchor="middle" class="small">0</text>
-<text x="330.00" y="275" text-anchor="middle" class="small muted">11</text>
-<rect x="360.00" y="252.00" width="36.00" height="0.00" rx="4" fill="#4f877c"><title>2025-12: 0 contributions</title></rect>
-<text x="378.00" y="243.00" text-anchor="middle" class="small">0</text>
-<text x="378.00" y="275" text-anchor="middle" class="small muted">12</text>
-<rect x="408.00" y="252.00" width="36.00" height="0.00" rx="4" fill="#4f877c"><title>2026-01: 0 contributions</title></rect>
-<text x="426.00" y="243.00" text-anchor="middle" class="small">0</text>
-<text x="426.00" y="275" text-anchor="middle" class="small muted">01</text>
-<rect x="456.00" y="246.17" width="36.00" height="5.83" rx="4" fill="#4f877c"><title>2026-02: 1 contributions</title></rect>
-<text x="474.00" y="237.17" text-anchor="middle" class="small">1</text>
-<text x="474.00" y="275" text-anchor="middle" class="small muted">02</text>
-<rect x="504.00" y="141.17" width="36.00" height="110.83" rx="4" fill="#4f877c"><title>2026-03: 19 contributions</title></rect>
-<text x="522.00" y="132.17" text-anchor="middle" class="small">19</text>
-<text x="522.00" y="275" text-anchor="middle" class="small muted">03</text>
-<rect x="552.00" y="217.00" width="36.00" height="35.00" rx="4" fill="#4f877c"><title>2026-04: 6 contributions</title></rect>
-<text x="570.00" y="208.00" text-anchor="middle" class="small">6</text>
-<text x="570.00" y="275" text-anchor="middle" class="small muted">04</text>
-<rect x="600.00" y="193.67" width="36.00" height="58.33" rx="4" fill="#4f877c"><title>2026-05: 10 contributions</title></rect>
-<text x="618.00" y="184.67" text-anchor="middle" class="small">10</text>
-<text x="618.00" y="275" text-anchor="middle" class="small muted">05</text>
-<rect x="648.00" y="170.33" width="36.00" height="81.67" rx="4" fill="#4f877c"><title>2026-06: 14 contributions</title></rect>
-<text x="666.00" y="161.33" text-anchor="middle" class="small">14</text>
-<text x="666.00" y="275" text-anchor="middle" class="small muted">06</text>
-<rect x="696.00" y="176.17" width="36.00" height="75.83" rx="4" fill="#4f877c"><title>2026-07: 13 contributions</title></rect>
-<text x="714.00" y="167.17" text-anchor="middle" class="small">13</text>
-<text x="714.00" y="275" text-anchor="middle" class="small muted">07</text>
-<rect x="744.00" y="182.00" width="36.00" height="70.00" rx="4" fill="#4f877c"><title>2026-08: 12 contributions</title></rect>
-<text x="762.00" y="173.00" text-anchor="middle" class="small">12</text>
-<text x="762.00" y="275" text-anchor="middle" class="small muted">08</text>
-<rect x="792.00" y="170.33" width="36.00" height="81.67" rx="4" fill="#4f877c"><title>2026-09: 14 contributions</title></rect>
-<text x="810.00" y="161.33" text-anchor="middle" class="small">14</text>
-<text x="810.00" y="275" text-anchor="middle" class="small muted">09</text>
-<rect x="840.00" y="152.83" width="36.00" height="99.17" rx="4" fill="#4f877c"><title>2026-10: 17 contributions</title></rect>
-<text x="858.00" y="143.83" text-anchor="middle" class="small">17</text>
-<text x="858.00" y="275" text-anchor="middle" class="small muted">10</text>
-<rect x="888.00" y="112.00" width="36.00" height="140.00" rx="4" fill="#d58165"><title>2026-11: 24 contributions</title></rect>
-<text x="906.00" y="103.00" text-anchor="middle" class="small">24</text>
-<text x="906.00" y="275" text-anchor="middle" class="small muted">11</text>
+<rect x="312.00" y="252.00" width="32.57" height="0.00" rx="4" fill="#4f877c"><title>2025-11: 0 contributions</title></rect>
+<text x="328.29" y="243.00" text-anchor="middle" class="small">0</text>
+<text x="328.29" y="275" text-anchor="middle" class="small muted">11</text>
+<rect x="356.57" y="252.00" width="32.57" height="0.00" rx="4" fill="#4f877c"><title>2025-12: 0 contributions</title></rect>
+<text x="372.86" y="243.00" text-anchor="middle" class="small">0</text>
+<text x="372.86" y="275" text-anchor="middle" class="small muted">12</text>
+<rect x="401.14" y="252.00" width="32.57" height="0.00" rx="4" fill="#4f877c"><title>2026-01: 0 contributions</title></rect>
+<text x="417.43" y="243.00" text-anchor="middle" class="small">0</text>
+<text x="417.43" y="275" text-anchor="middle" class="small muted">01</text>
+<rect x="445.71" y="246.17" width="32.57" height="5.83" rx="4" fill="#4f877c"><title>2026-02: 1 contributions</title></rect>
+<text x="462.00" y="237.17" text-anchor="middle" class="small">1</text>
+<text x="462.00" y="275" text-anchor="middle" class="small muted">02</text>
+<rect x="490.29" y="141.17" width="32.57" height="110.83" rx="4" fill="#4f877c"><title>2026-03: 19 contributions</title></rect>
+<text x="506.57" y="132.17" text-anchor="middle" class="small">19</text>
+<text x="506.57" y="275" text-anchor="middle" class="small muted">03</text>
+<rect x="534.86" y="217.00" width="32.57" height="35.00" rx="4" fill="#4f877c"><title>2026-04: 6 contributions</title></rect>
+<text x="551.14" y="208.00" text-anchor="middle" class="small">6</text>
+<text x="551.14" y="275" text-anchor="middle" class="small muted">04</text>
+<rect x="579.43" y="193.67" width="32.57" height="58.33" rx="4" fill="#4f877c"><title>2026-05: 10 contributions</title></rect>
+<text x="595.71" y="184.67" text-anchor="middle" class="small">10</text>
+<text x="595.71" y="275" text-anchor="middle" class="small muted">05</text>
+<rect x="624.00" y="170.33" width="32.57" height="81.67" rx="4" fill="#4f877c"><title>2026-06: 14 contributions</title></rect>
+<text x="640.29" y="161.33" text-anchor="middle" class="small">14</text>
+<text x="640.29" y="275" text-anchor="middle" class="small muted">06</text>
+<rect x="668.57" y="176.17" width="32.57" height="75.83" rx="4" fill="#4f877c"><title>2026-07: 13 contributions</title></rect>
+<text x="684.86" y="167.17" text-anchor="middle" class="small">13</text>
+<text x="684.86" y="275" text-anchor="middle" class="small muted">07</text>
+<rect x="713.14" y="182.00" width="32.57" height="70.00" rx="4" fill="#4f877c"><title>2026-08: 12 contributions</title></rect>
+<text x="729.43" y="173.00" text-anchor="middle" class="small">12</text>
+<text x="729.43" y="275" text-anchor="middle" class="small muted">08</text>
+<rect x="757.71" y="170.33" width="32.57" height="81.67" rx="4" fill="#4f877c"><title>2026-09: 14 contributions</title></rect>
+<text x="774.00" y="161.33" text-anchor="middle" class="small">14</text>
+<text x="774.00" y="275" text-anchor="middle" class="small muted">09</text>
+<rect x="802.29" y="152.83" width="32.57" height="99.17" rx="4" fill="#4f877c"><title>2026-10: 17 contributions</title></rect>
+<text x="818.57" y="143.83" text-anchor="middle" class="small">17</text>
+<text x="818.57" y="275" text-anchor="middle" class="small muted">10</text>
+<rect x="846.86" y="112.00" width="32.57" height="140.00" rx="4" fill="#4f877c"><title>2026-11: 24 contributions</title></rect>
+<text x="863.14" y="103.00" text-anchor="middle" class="small">24</text>
+<text x="863.14" y="275" text-anchor="middle" class="small muted">11</text>
+<rect x="891.43" y="252.00" width="32.57" height="0.00" rx="4" fill="#d58165"><title>2026-12: 0 contributions</title></rect>
+<text x="907.71" y="243.00" text-anchor="middle" class="small">0</text>
+<text x="907.71" y="275" text-anchor="middle" class="small muted">12</text>
 <text x="306" y="83" class="label">贡献记录 / 按月汇总</text>
-<text x="30" y="311" class="small muted">2025-11-30 — 2026-11-30 · 首尾月份为部分月份 · 来源：GitHub API</text>
+<text x="30" y="311" class="small muted">2025-11-30 — 2026-12-01 · 首尾月份为部分月份 · 来源：GitHub API</text>
 </svg>
